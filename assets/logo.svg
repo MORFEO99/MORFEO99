@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">MORFEO99 Monogram Logo</title>
+  <desc id="desc">Logotipo geométrico con monograma M de identidad visual Cyber Technology Premium para MORFEO99.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C16"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="holoSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#0066FF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.16"/>
+    </linearGradient>
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowCore" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00D9FF" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="8" y="8" width="224" height="224" rx="44" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="8" y="8" width="224" height="224" rx="44" fill="url(#grid)"/>
+  <rect x="8" y="8" width="224" height="224" rx="44" fill="url(#holoSheen)"/>
+
+  <!-- Ambient radial glow -->
+  <circle cx="120" cy="116" r="68" fill="#0066FF" fill-opacity="0.12" filter="url(#glowCore)"/>
+
+  <!-- Outer hexagonal tech frame -->
+  <polygon points="120,24 203,72 203,168 120,216 37,168 37,72" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-opacity="0.75"/>
+  <polygon points="120,34 194,77 194,163 120,206 46,163 46,77" fill="none" stroke="#00D9FF" stroke-width="0.8" stroke-opacity="0.28" stroke-dasharray="10 6"/>
+
+  <!-- Subtle corner circuit nodes -->
+  <path d="M 26 72 L 37 72 M 203 168 L 214 168 M 120 14 L 120 24 M 120 216 L 120 226" stroke="#00D9FF" stroke-width="1.4" stroke-opacity="0.6" stroke-linecap="round"/>
+  <circle cx="120" cy="24" r="2.6" fill="#00D9FF" filter="url(#glowSoft)"/>
+  <circle cx="120" cy="216" r="2.6" fill="#7C3AED" filter="url(#glowSoft)"/>
+  <circle cx="37" cy="72" r="2.4" fill="#0066FF"/>
+  <circle cx="203" cy="168" r="2.4" fill="#00D9FF"/>
+
+  <!-- Geometric M Monogram -->
+  <g filter="url(#glowSoft)">
+    <!-- Left pillar -->
+    <polygon points="68,162 68,78 88,78 88,162" fill="#F5F7FA"/>
+    <!-- Left diagonal facet -->
+    <polygon points="68,78 88,78 120,126 120,152" fill="url(#brandGrad)"/>
+    <!-- Right diagonal facet -->
+    <polygon points="172,78 152,78 120,126 120,152" fill="url(#brandGrad)"/>
+    <!-- Right pillar -->
+    <polygon points="152,162 152,78 172,78 172,162" fill="#F5F7FA"/>
+    <!-- Precision bevel highlight -->
+    <polyline points="68,78 88,78 120,126 152,78 172,78" fill="none" stroke="#00D9FF" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Core diamond nexus -->
+    <polygon points="120,96 129,108 120,120 111,108" fill="#00D9FF" fill-opacity="0.95"/>
+  </g>
+
+  <!-- Subtle bottom label -->
+  <text x="120" y="191" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="4">MORFEO99</text>
+</svg>

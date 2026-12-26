@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="EduSmart - Sistema de gestión académica">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061022"/>
+      <stop offset="55%" stop-color="#0A1931"/>
+      <stop offset="100%" stop-color="#080C16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0066FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#061022" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00D9FF" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="640" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="640" height="320" fill="url(#bg)"/>
+    <rect width="640" height="320" fill="url(#grid)"/>
+    <rect width="640" height="320" fill="url(#glow)"/>
+    <rect x="0" y="0" width="640" height="3.5" fill="url(#accent)"/>
+
+    <!-- Abstract Academic Dashboard UI Preview -->
+    <g transform="translate(382, 54)">
+      <rect x="0" y="0" width="228" height="196" rx="12" fill="#0B1528" fill-opacity="0.92" stroke="#00D9FF" stroke-opacity="0.32" stroke-width="1"/>
+      <!-- Window dots -->
+      <circle cx="16" cy="15" r="3" fill="#00D9FF" fill-opacity="0.8"/>
+      <circle cx="28" cy="15" r="3" fill="#0066FF" fill-opacity="0.7"/>
+      <circle cx="40" cy="15" r="3" fill="#F5F7FA" fill-opacity="0.35"/>
+      <line x1="0" y1="28" x2="228" y2="28" stroke="#1E3A5F" stroke-width="1"/>
+      <!-- Sidebar bars -->
+      <rect x="12" y="42" width="44" height="8" rx="4" fill="#00D9FF" fill-opacity="0.7"/>
+      <rect x="12" y="58" width="38" height="6" rx="3" fill="#334155"/>
+      <rect x="12" y="72" width="42" height="6" rx="3" fill="#334155"/>
+      <rect x="12" y="86" width="34" height="6" rx="3" fill="#334155"/>
+      <rect x="12" y="100" width="40" height="6" rx="3" fill="#334155"/>
+      <line x1="68" y1="28" x2="68" y2="196" stroke="#1E3A5F" stroke-width="0.9"/>
+      <!-- Top mini cards -->
+      <rect x="80" y="42" width="62" height="36" rx="6" fill="#0F2342" stroke="#0066FF" stroke-opacity="0.45" stroke-width="0.8"/>
+      <rect x="88" y="50" width="28" height="5" rx="2.5" fill="#00D9FF"/>
+      <rect x="88" y="61" width="42" height="7" rx="3.5" fill="#F5F7FA" fill-opacity="0.75"/>
+      <rect x="150" y="42" width="64" height="36" rx="6" fill="#0F2342" stroke="#00D9FF" stroke-opacity="0.4" stroke-width="0.8"/>
+      <rect x="158" y="50" width="26" height="5" rx="2.5" fill="#0066FF"/>
+      <rect x="158" y="61" width="46" height="7" rx="3.5" fill="#F5F7FA" fill-opacity="0.75"/>
+      <!-- Bar chart representing tracking -->
+      <rect x="80" y="88" width="134" height="62" rx="6" fill="#0F2342" stroke="#1E3A5F" stroke-width="0.8"/>
+      <rect x="94" y="122" width="14" height="18" rx="3" fill="#0066FF" fill-opacity="0.75"/>
+      <rect x="116" y="110" width="14" height="30" rx="3" fill="#0095FF"/>
+      <rect x="138" y="116" width="14" height="24" rx="3" fill="#00B4FF"/>
+      <rect x="160" y="100" width="14" height="40" rx="3" fill="#00D9FF"/>
+      <rect x="182" y="106" width="14" height="34" rx="3" fill="#F5F7FA" fill-opacity="0.85"/>
+      <!-- Bottom row -->
+      <rect x="80" y="160" width="134" height="22" rx="5" fill="#0F2342"/>
+      <rect x="90" y="168" width="76" height="6" rx="3" fill="#38BDF8" fill-opacity="0.5"/>
+      <circle cx="196" cy="171" r="4" fill="#00D9FF"/>
+    </g>
+
+    <!-- Left Content -->
+    <rect x="30" y="34" width="144" height="24" rx="12" fill="#0066FF" fill-opacity="0.2" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="102" y="50" text-anchor="middle" fill="#00D9FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">PROYECTO PRINCIPAL</text>
+
+    <text x="30" y="102" fill="#F5F7FA" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="0.4">EduSmart</text>
+    <rect x="30" y="114" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="30" y="144" fill="#CBD5E1" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Sistema de gestión académica</text>
+    <text x="30" y="165" fill="#94A3B8" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">para estudiantes, docentes, tutores</text>
+    <text x="30" y="183" fill="#94A3B8" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">y administradores.</text>
+
+    <!-- Tech pills -->
+    <g font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5" font-weight="600">
+      <rect x="30" y="216" width="60" height="22" rx="6" fill="#0F2342" stroke="#0066FF" stroke-opacity="0.6"/>
+      <text x="60" y="231" text-anchor="middle" fill="#E0F2FE">Python</text>
+      <rect x="98" y="216" width="62" height="22" rx="6" fill="#0F2342" stroke="#0066FF" stroke-opacity="0.6"/>
+      <text x="129" y="231" text-anchor="middle" fill="#E0F2FE">Django</text>
+      <rect x="168" y="216" width="56" height="22" rx="6" fill="#0F2342" stroke="#00D9FF" stroke-opacity="0.6"/>
+      <text x="196" y="231" text-anchor="middle" fill="#CFFAFE">React</text>
+      <rect x="232" y="216" width="76" height="22" rx="6" fill="#0F2342" stroke="#00D9FF" stroke-opacity="0.5"/>
+      <text x="270" y="231" text-anchor="middle" fill="#CFFAFE">Bootstrap</text>
+      <rect x="30" y="246" width="124" height="22" rx="6" fill="#0F2342" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="92" y="261" text-anchor="middle" fill="#E0F2FE">MySQL / MariaDB</text>
+    </g>
+
+    <text x="30" y="294" fill="#00D9FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" letter-spacing="0.4">github.com/MORFEO99/EDUSMART</text>
+    <rect x="0.75" y="0.75" width="638.5" height="318.5" rx="15.5" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
+  </g>
+</svg>

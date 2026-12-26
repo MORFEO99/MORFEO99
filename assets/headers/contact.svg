@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Contacto profesional">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080C16"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#080C16" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#0066FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="0" y="10" width="4" height="44" rx="2" fill="url(#bar)"/>
+  <text x="28" y="25" fill="#00D9FF" font-family="Consolas, 'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="600" letter-spacing="2">05 // CONECTEMOS</text>
+  <text x="28" y="49" fill="#F5F7FA" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.6">Contacto profesional</text>
+  <line x1="280" y1="42" x2="1156" y2="42" stroke="url(#accent)" stroke-width="1.2" stroke-opacity="0.55"/>
+  <circle cx="1164" cy="42" r="3" fill="#00D9FF"/>
+  <circle cx="1176" cy="42" r="2" fill="#7C3AED"/>
+</svg>

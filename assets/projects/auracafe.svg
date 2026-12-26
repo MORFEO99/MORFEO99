@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="AuraCafé - Sistema de gestión integral para cafeterías">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140C08"/>
+      <stop offset="55%" stop-color="#21140E"/>
+      <stop offset="100%" stop-color="#120B08"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5E9D3"/>
+      <stop offset="45%" stop-color="#D4A253"/>
+      <stop offset="100%" stop-color="#9C6B28"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#D4A253" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#784C1C" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#140C08" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#D4A253" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="640" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="640" height="320" fill="url(#bg)"/>
+    <rect width="640" height="320" fill="url(#grid)"/>
+    <rect width="640" height="320" fill="url(#glow)"/>
+    <rect x="0" y="0" width="640" height="3.5" fill="url(#gold)"/>
+
+    <!-- Abstract POS / Café Emblem Preview -->
+    <g transform="translate(392, 54)">
+      <rect x="0" y="0" width="218" height="196" rx="12" fill="#1C120D" fill-opacity="0.92" stroke="#D4A253" stroke-opacity="0.38" stroke-width="1"/>
+      <!-- Cup Minimalist Geometric Icon -->
+      <circle cx="109" cy="68" r="34" fill="#2A1B13" stroke="#D4A253" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M 92 60 L 122 60 L 118 82 C 117 87 97 87 96 82 Z" fill="none" stroke="#F5E9D3" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 122 64 L 128 64 C 132 64 132 74 126 75 L 120 75" fill="none" stroke="#D4A253" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 101 52 Q 103 46 101 42 M 108 51 Q 110 45 108 41 M 115 52 Q 117 46 115 42" fill="none" stroke="#D4A253" stroke-width="1.3" stroke-linecap="round"/>
+      <!-- Order / Inventory lines -->
+      <rect x="20" y="118" width="178" height="16" rx="5" fill="#2C1D15"/>
+      <rect x="28" y="123" width="76" height="6" rx="3" fill="#F5E9D3" fill-opacity="0.7"/>
+      <rect x="150" y="123" width="38" height="6" rx="3" fill="#D4A253"/>
+
+      <rect x="20" y="142" width="178" height="16" rx="5" fill="#2C1D15"/>
+      <rect x="28" y="147" width="96" height="6" rx="3" fill="#E7D6B8" fill-opacity="0.55"/>
+      <rect x="158" y="147" width="30" height="6" rx="3" fill="#D4A253" fill-opacity="0.8"/>
+
+      <rect x="20" y="166" width="178" height="16" rx="5" fill="#2C1D15"/>
+      <rect x="28" y="171" width="64" height="6" rx="3" fill="#E7D6B8" fill-opacity="0.45"/>
+      <rect x="142" y="171" width="46" height="6" rx="3" fill="#9C6B28"/>
+    </g>
+
+    <!-- Left Content -->
+    <rect x="30" y="34" width="142" height="24" rx="12" fill="#D4A253" fill-opacity="0.16" stroke="#D4A253" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="101" y="50" text-anchor="middle" fill="#F5E9D3" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">SISTEMA COMERCIAL</text>
+
+    <text x="30" y="102" fill="#F5E9D3" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="0.4">AuraCafé</text>
+    <rect x="30" y="114" width="120" height="3" rx="1.5" fill="url(#gold)"/>
+
+    <text x="30" y="144" fill="#E7D6B8" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Sistema de gestión integral</text>
+    <text x="30" y="165" fill="#B59E82" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">para operación, pedidos, inventario</text>
+    <text x="30" y="183" fill="#B59E82" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">y ventas en cafeterías.</text>
+
+    <!-- Module Pills -->
+    <g font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5" font-weight="600">
+      <rect x="30" y="216" width="68" height="22" rx="6" fill="#2A1B13" stroke="#D4A253" stroke-opacity="0.55"/>
+      <text x="64" y="231" text-anchor="middle" fill="#F5E9D3">Pedidos</text>
+      <rect x="106" y="216" width="84" height="22" rx="6" fill="#2A1B13" stroke="#D4A253" stroke-opacity="0.55"/>
+      <text x="148" y="231" text-anchor="middle" fill="#F5E9D3">Inventario</text>
+      <rect x="198" y="216" width="62" height="22" rx="6" fill="#2A1B13" stroke="#D4A253" stroke-opacity="0.55"/>
+      <text x="229" y="231" text-anchor="middle" fill="#F5E9D3">Ventas</text>
+      <rect x="30" y="246" width="144" height="22" rx="6" fill="#2A1B13" stroke="#9C6B28" stroke-opacity="0.7"/>
+      <text x="102" y="261" text-anchor="middle" fill="#E7D6B8">Atención al cliente</text>
+    </g>
+
+    <text x="30" y="294" fill="#D4A253" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" letter-spacing="0.4">[ Enlace / Capturas editables ]</text>
+    <rect x="0.75" y="0.75" width="638.5" height="318.5" rx="15.5" fill="none" stroke="#463020" stroke-width="1.2"/>
+  </g>
+</svg>

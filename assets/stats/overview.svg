@@ -51,7 +51,7 @@
       <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="40" y="34" fill="#00D9FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">TELEMETRÍA // MORFEO99</text>
-    <text x="572" y="34" text-anchor="end" fill="#64748B" font-family="Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.6">LIVE · 2026-12-26 21:22 UTC</text>
+    <text x="572" y="34" text-anchor="end" fill="#64748B" font-family="Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.6">LIVE · 2026-12-26 21:40 UTC</text>
     <line x1="24" y1="48" x2="576" y2="48" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Left KPI Grid (2x2) -->
@@ -60,7 +60,7 @@
       <rect x="0" y="0" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
       <rect x="0" y="14" width="3" height="42" rx="1.5" fill="#00D9FF"/>
       <text x="16" y="26" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="500">Commits (último año)</text>
-      <text x="16" y="54" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="24" font-weight="700">38</text>
+      <text x="16" y="54" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="24" font-weight="700">39</text>
 
       <!-- KPI 2: Public Repos -->
       <rect x="186" y="0" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
@@ -96,7 +96,7 @@
         <animate attributeName="stroke-dashoffset" from="301.6" to="220.2" dur="1.4s" fill="freeze"/>
       </circle>
       <!-- Center number -->
-      <text x="0" y="6" text-anchor="middle" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="28" font-weight="800">54</text>
+      <text x="0" y="6" text-anchor="middle" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="28" font-weight="800">55</text>
       <text x="0" y="24" text-anchor="middle" fill="#00D9FF" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">CONTRIB.</text>
     </g>
 

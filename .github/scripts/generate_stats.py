@@ -27,12 +27,16 @@ query($login: String!) {
   user(login: $login) {
     login
     followers { totalCount }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
       nodes {
         name
+        description
+        url
+        pushedAt
         stargazerCount
         forkCount
+        primaryLanguage { name color }
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
@@ -123,6 +127,22 @@ def parse_user_metrics(raw: dict) -> dict:
         if d["contributionCount"] > 0
     )
 
+    # Repositorios públicos más recientes (excluye el propio repo de perfil)
+    recent_repos = []
+    for n in nodes:
+        name = n.get("name", "")
+        if not name or name.lower() == user["login"].lower():
+            continue
+        prim = n.get("primaryLanguage") or {}
+        recent_repos.append({
+            "name": name,
+            "description": (n.get("description") or "").strip(),
+            "url": n.get("url") or f"https://github.com/{user['login']}/{name}",
+            "pushed_at": (n.get("pushedAt") or "")[:10],
+            "language": prim.get("name") or "—",
+        })
+    recent_repos = recent_repos[:6]
+
     return {
         "login": user["login"],
         "followers": user["followers"]["totalCount"],
@@ -136,6 +156,7 @@ def parse_user_metrics(raw: dict) -> dict:
         "active_days": active_days,
         "langs": langs,
         "recent_weeks": recent_weeks,
+        "recent_repos": recent_repos,
         "updated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
     }
 
@@ -447,6 +468,38 @@ def render_activity_svg(m: dict) -> str:
 '''
 
 
+def update_readme_recent_repos(readme_path: Path, repos: list) -> bool:
+    start_marker = "<!-- RECENT-REPOS:START -->"
+    end_marker = "<!-- RECENT-REPOS:END -->"
+    if not readme_path.exists():
+        return False
+    content = readme_path.read_text(encoding="utf-8")
+    if start_marker not in content or end_marker not in content:
+        return False
+
+    if repos:
+        rows = [
+            "| Proyecto | Descripción | Lenguaje | Actualizado |",
+            "| :--- | :--- | :---: | :---: |",
+        ]
+        for r in repos:
+            name = r["name"]
+            url = r["url"]
+            desc = r["description"].replace("|", "\\|") if r["description"] else "Repositorio público en desarrollo."
+            lang = f"`{r['language']}`" if r["language"] != "—" else "—"
+            pushed = r["pushed_at"] or "—"
+            rows.append(f"| [**{name}**]({url}) | {desc} | {lang} | `{pushed}` |")
+        block = "\n".join(rows)
+    else:
+        block = "_Sin repositorios públicos recientes todavía._"
+
+    before = content.split(start_marker, 1)[0]
+    after = content.split(end_marker, 1)[1]
+    updated = f"{before}{start_marker}\n{block}\n{end_marker}{after}"
+    readme_path.write_text(updated, encoding="utf-8")
+    return True
+
+
 def main() -> int:
     out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("assets/stats")
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -466,8 +519,13 @@ def main() -> int:
     (out_dir / "overview.svg").write_text(render_overview_svg(metrics), encoding="utf-8")
     (out_dir / "languages.svg").write_text(render_languages_svg(metrics), encoding="utf-8")
     (out_dir / "activity.svg").write_text(render_activity_svg(metrics), encoding="utf-8")
+
+    readme_path = Path(os.environ.get("README_PATH", "README.md"))
+    if update_readme_recent_repos(readme_path, metrics["recent_repos"]):
+        print(f"Updated recent repositories table in {readme_path}")
+
     print(f"Generated overview.svg, languages.svg, activity.svg in {out_dir}")
-    print(json.dumps({k: v for k, v in metrics.items() if k != "recent_weeks"}, indent=2))
+    print(json.dumps({k: v for k, v in metrics.items() if k not in ("recent_weeks", "recent_repos")}, indent=2))
     return 0
 
 

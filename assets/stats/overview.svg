@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img" aria-label="Telemetría de GitHub de MORFEO99">
+  <defs>
+    <linearGradient id="bgOv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="55%" stop-color="#080C16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="energyOv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="50%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="scanOv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="haloOv" cx="84%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#00D9FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080C16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridOv" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00D9FF" stroke-opacity="0.045" stroke-width="0.7"/>
+    </pattern>
+    <filter id="glowOv" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clipOv">
+      <rect x="0" y="0" width="600" height="250" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipOv)">
+    <rect width="600" height="250" fill="url(#bgOv)"/>
+    <rect width="600" height="250" fill="url(#gridOv)"/>
+    <rect width="600" height="250" fill="url(#haloOv)"/>
+    <rect x="0" y="0" width="600" height="2.5" fill="url(#energyOv)"/>
+
+    <!-- Animated energy pulse across top border -->
+    <rect x="-180" y="0" width="180" height="2.5" fill="url(#scanOv)">
+      <animate attributeName="x" from="-180" to="620" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header -->
+    <circle cx="28" cy="30" r="3.5" fill="#00D9FF" filter="url(#glowOv)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="34" fill="#00D9FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">TELEMETRÍA // MORFEO99</text>
+    <text x="572" y="34" text-anchor="end" fill="#64748B" font-family="Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.6">LIVE · 2026-12-26 21:22 UTC</text>
+    <line x1="24" y1="48" x2="576" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Left KPI Grid (2x2) -->
+    <g transform="translate(24, 66)">
+      <!-- KPI 1: Commits -->
+      <rect x="0" y="0" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="14" width="3" height="42" rx="1.5" fill="#00D9FF"/>
+      <text x="16" y="26" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="500">Commits (último año)</text>
+      <text x="16" y="54" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="24" font-weight="700">38</text>
+
+      <!-- KPI 2: Public Repos -->
+      <rect x="186" y="0" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+      <rect x="186" y="14" width="3" height="42" rx="1.5" fill="#0066FF"/>
+      <text x="202" y="26" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="500">Repositorios públicos</text>
+      <text x="202" y="54" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="24" font-weight="700">10</text>
+
+      <!-- KPI 3: Active Days -->
+      <rect x="0" y="82" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="96" width="3" height="42" rx="1.5" fill="#7C3AED"/>
+      <text x="16" y="108" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="500">Días activos (año)</text>
+      <text x="16" y="136" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="24" font-weight="700">9</text>
+
+      <!-- KPI 4: PRs & Stars -->
+      <rect x="186" y="82" width="174" height="70" rx="10" fill="#0D1424" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+      <rect x="186" y="96" width="3" height="42" rx="1.5" fill="#38BDF8"/>
+      <text x="202" y="108" fill="#8B949E" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="500">PRs / Estrellas</text>
+      <text x="202" y="136" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="22" font-weight="700">0 <tspan fill="#475569" font-size="16">/</tspan> 0</text>
+    </g>
+
+    <!-- Right Animated Telemetry Ring -->
+    <g transform="translate(492, 142)">
+      <!-- Rotating outer dashed arc -->
+      <circle r="64" fill="none" stroke="#00D9FF" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="10 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Track ring -->
+      <circle r="48" fill="none" stroke="#1E293B" stroke-width="7"/>
+      <!-- Animated progress ring -->
+      <circle r="48" fill="none" stroke="url(#energyOv)" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="301.6" stroke-dashoffset="220.2"
+        transform="rotate(-90)" filter="url(#glowOv)">
+        <animate attributeName="stroke-dashoffset" from="301.6" to="220.2" dur="1.4s" fill="freeze"/>
+      </circle>
+      <!-- Center number -->
+      <text x="0" y="6" text-anchor="middle" fill="#F5F7FA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="28" font-weight="800">54</text>
+      <text x="0" y="24" text-anchor="middle" fill="#00D9FF" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">CONTRIB.</text>
+    </g>
+
+    <!-- Corner HUD brackets -->
+    <path d="M 12 22 L 12 12 L 22 12" fill="none" stroke="#00D9FF" stroke-opacity="0.5" stroke-width="1.3"/>
+    <path d="M 578 238 L 588 238 L 588 228" fill="none" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="0.75" y="0.75" width="598.5" height="248.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+</svg>

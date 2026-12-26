@@ -289,44 +289,22 @@ Mi objetivo profesional es consolidar proyectos de ingeniería que trasciendan e
 
 <div align="center">
 
-<!-- GitHub Stats (ghstats.dev) -->
+<!-- Tarjetas SVG propias y animadas (actualizadas automáticamente por GitHub Actions) -->
 <p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=MORFEO99&theme=tokyonight&border_radius=12"
-    alt="Estadísticas de GitHub de MORFEO99 (ghstats.dev)"
-  />
+  <img width="49%" src="./assets/stats/overview.svg" alt="Telemetría y estadísticas de GitHub de MORFEO99" />
+  <img width="49%" src="./assets/stats/languages.svg" alt="Lenguajes más utilizados por MORFEO99" />
 </p>
 
-<br />
-
-<!-- GitHub Stats & Top Languages -->
-<p align="center">
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=MORFEO99&show_icons=true&hide_border=false&bg_color=080C16&border_color=1E293B&title_color=00D9FF&icon_color=0066FF&text_color=F5F7FA&ring_color=7C3AED&locale=es"
-    alt="Estadísticas de GitHub de MORFEO99"
-  />
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MORFEO99&layout=compact&hide_border=false&bg_color=080C16&border_color=1E293B&title_color=00D9FF&text_color=F5F7FA&langs_count=6&locale=es"
-    alt="Lenguajes más utilizados por MORFEO99"
-  />
-</p>
-
-<br />
-
-<!-- Animación Snake de contribuciones (generada por .github/workflows/snake.yml) -->
+<!-- Animación Snake de contribuciones (paleta Cyber Neon, generada por .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MORFEO99/MORFEO99/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MORFEO99/MORFEO99/output/snake.svg" />
-    <img alt="Animación de contribuciones en GitHub de MORFEO99" src="https://raw.githubusercontent.com/MORFEO99/MORFEO99/output/snake-dark.svg" width="95%" />
+    <img alt="Animación de contribuciones en GitHub de MORFEO99" src="https://raw.githubusercontent.com/MORFEO99/MORFEO99/output/snake-dark.svg" width="98%" />
   </picture>
 </p>
 
-<br />
-
-<!-- GitHub Streak -->
+<!-- GitHub Streak (servicio activo verificado) -->
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=MORFEO99&background=080C16&border=1E293B&stroke=1E293B&ring=00D9FF&fire=7C3AED&currStreakNum=F5F7FA&sideNums=F5F7FA&currStreakLabel=00D9FF&sideLabels=8B949E&dates=8B949E&locale=es"
@@ -334,32 +312,14 @@ Mi objetivo profesional es consolidar proyectos de ingeniería que trasciendan e
   />
 </p>
 
-<br />
-
-<!-- Activity Graph -->
+<!-- Gráfico semanal animado propio (sin dependencias externas) -->
 <p align="center">
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MORFEO99&bg_color=080C16&color=8B949E&line=0066FF&point=00D9FF&area=true&area_color=0066FF&title_color=00D9FF&hide_border=false&border_color=1E293B&radius=12"
-    alt="Gráfico de actividad de contribuciones de MORFEO99"
-  />
+  <img width="98%" src="./assets/stats/activity.svg" alt="Actividad semanal de contribuciones de MORFEO99" />
 </p>
 
 <br />
 
-<!-- Trofeos (desplegable para evitar saturación visual y aislar si el servicio externo falla) -->
-<details>
-  <summary><strong>Ver trofeos de GitHub (servicio externo opcional)</strong></summary>
-  <br />
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=MORFEO99&theme=radical&no-frame=false&no-bg=false&margin-w=10&margin-h=10&column=6"
-    alt="Trofeos de GitHub de MORFEO99"
-  />
-</details>
-
-<br />
-
-<sub><em>Las métricas se obtienen dinámicamente desde servicios públicos de GitHub para el usuario <code>MORFEO99</code>. Si alguna tarjeta tarda en responder por límites temporales del servicio, puedes recargar la página o sustituir el endpoint por un espejo autoalojado.</em></sub>
+<sub><em>Las tarjetas de telemetría, lenguajes y actividad se generan automáticamente desde la API oficial de GitHub para <code>MORFEO99</code> mediante GitHub Actions, garantizando carga instantánea y sin fallos de servicios externos.</em></sub>
 
 </div>
 

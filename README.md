@@ -281,12 +281,12 @@ Mi objetivo profesional es consolidar proyectos de ingeniería que trasciendan e
 <!-- RECENT-REPOS:START -->
 | Proyecto | Descripción | Lenguaje | Actualizado |
 | :--- | :--- | :---: | :---: |
+| [**feliz-cumple-papa**](https://github.com/MORFEO99/feliz-cumple-papa) | Homenaje interactivo de cumpleaños para papá | `HTML` | `2026-12-29` |
 | [**socialnet**](https://github.com/MORFEO99/socialnet) | Repositorio público en desarrollo. | `HTML` | `2026-09-15` |
 | [**curso-programacion**](https://github.com/MORFEO99/curso-programacion) | Repositorio público en desarrollo. | `HTML` | `2026-09-12` |
 | [**cuso**](https://github.com/MORFEO99/cuso) | Repositorio público en desarrollo. | `HTML` | `2026-09-11` |
 | [**veterinaria-salesiana**](https://github.com/MORFEO99/veterinaria-salesiana) | Repositorio público en desarrollo. | `HTML` | `2026-09-11` |
 | [**practica-2**](https://github.com/MORFEO99/practica-2) | ejercicio2 | `HTML` | `2026-09-11` |
-| [**practica-sqlite-html**](https://github.com/MORFEO99/practica-sqlite-html) | Laboratorio | `HTML` | `2026-09-11` |
 <!-- RECENT-REPOS:END -->
 
 <sub><em>Esta tabla se actualiza automáticamente cada 12 horas desde GitHub Actions cada vez que publicas o actualizas un repositorio.</em></sub>
